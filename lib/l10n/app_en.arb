@@ -1,0 +1,407 @@
+{
+  "@@locale": "en",
+  "appTitle": "Dairy App",
+  "splashTapToContinue": "Tap anywhere to continue",
+  "splashTagline": "Fresh milk, simplified daily tracking.",
+  "navToday": "Today",
+  "navCustomers": "Customers",
+  "navMonth": "Month",
+  "navHistory": "History",
+  "navProfile": "Profile",
+  "homeTitle": "Daily Milk Entry",
+  "moreOptionsTooltip": "More options",
+  "themeSystem": "Theme: System",
+  "themeLight": "Theme: Light",
+  "themeDark": "Theme: Dark",
+  "openProfile": "Open profile",
+  "copyPreviousDay": "Copy from previous day",
+  "markAllPresent": "Mark all delivered",
+  "dialogCopyPreviousTitle": "Copy from previous day?",
+  "dialogCopyPreviousBody": "Copy {shift} route entries from {fromDate} to {toDate}.",
+  "@dialogCopyPreviousBody": {
+    "placeholders": {
+      "shift": {},
+      "fromDate": {},
+      "toDate": {}
+    }
+  },
+  "overwriteExistingTitle": "Overwrite existing entries",
+  "overwriteExistingSubtitle": "If off, customers who already have a row for the target day are skipped.",
+  "cancel": "Cancel",
+  "copy": "Copy",
+  "overwriteRowsTitle": "Overwrite existing rows?",
+  "overwriteRowsBody": "Existing milk entries for this date will be replaced with values from the previous day. This cannot be undone automatically.",
+  "overwrite": "Overwrite",
+  "snackCopyResult": "Copied: {applied} updated, {skipped} skipped.",
+  "@snackCopyResult": {
+    "placeholders": {
+      "applied": {},
+      "skipped": {}
+    }
+  },
+  "snackCopyFailed": "Copy failed: {error}",
+  "@snackCopyFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "dialogMarkEveryoneTitle": "Mark everyone delivered?",
+  "dialogMarkEveryoneBody": "For {shift} on {date}: adds a delivered (0 L) row where missing, and turns not-delivered rows into delivered with 0 L. Existing delivered rows are left as-is.",
+  "@dialogMarkEveryoneBody": {
+    "placeholders": {
+      "shift": {},
+      "date": {}
+    }
+  },
+  "markAllPresentButton": "Mark all delivered",
+  "snackMarkUpdated": "Updated {count} customer(s).",
+  "@snackMarkUpdated": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "snackMarkFailed": "Could not update: {error}",
+  "@snackMarkFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "homeErrorLoad": "Could not load today's list. Check your connection and try again in a moment.",
+  "retry": "Retry",
+  "shiftMorning": "Morning",
+  "shiftEvening": "Evening",
+  "searchCustomerHint": "Search customer by name",
+  "clearSearchTooltip": "Clear search",
+  "noShiftCustomers": "No {shift} customers",
+  "@noShiftCustomers": {
+    "placeholders": {
+      "shift": {}
+    }
+  },
+  "noCustomersYet": "No customers yet",
+  "hintAddCustomersShift": "Switch shift above or add customers for this route in the Customers tab.",
+  "hintAddCustomersEmpty": "Add customers from the Customers tab to start recording milk delivery.",
+  "addCustomers": "Add customers",
+  "noNameMatches": "No name matches",
+  "customerSave": "Save",
+  "customerPresent": "Delivered",
+  "customerAbsent": "Not delivered",
+  "milkAmount": "Milk amount",
+  "otherAmount": "Other",
+  "typeAmount": "Type amount",
+  "amountHint": "e.g. 1.75",
+  "customerRowHintPresent": "Choose an amount from the list or Other, then tap Save.",
+  "customerRowHintAbsent": "Not delivered is saved when you switch above.",
+  "couldNotSave": "Could not save: {error}",
+  "@couldNotSave": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "milkCow": "Cow",
+  "milkBuffalo": "Buffalo",
+  "customersTitle": "Customers",
+  "menuExportTooltip": "Export, backup, profile",
+  "exportCsv": "Export CSV (share)",
+  "shareDatabase": "Share database file",
+  "openBusinessProfile": "Business profile (UPI)",
+  "deleteCustomerTitle": "Delete customer?",
+  "deleteCustomerBodyHistory": "{name} has {count} delivery record(s). Deleting will remove the customer and all their delivery history.",
+  "@deleteCustomerBodyHistory": {
+    "placeholders": {
+      "name": {},
+      "count": {}
+    }
+  },
+  "deleteCustomerBodySimple": "Remove {name}?",
+  "@deleteCustomerBodySimple": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "delete": "Delete",
+  "exportCsvError": "Could not export CSV: {error}",
+  "@exportCsvError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "shareDbError": "Could not share database: {error}",
+  "@shareDbError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "noCustomers": "No customers",
+  "tapToAddCustomer": "Tap + to add your first customer.",
+  "searchCustomersHint": "Search name, phone, address…",
+  "clear": "Clear",
+  "noSearchResults": "No matches for your search.",
+  "tryDifferentSearch": "Try a different keyword.",
+  "searchByVoiceTooltip": "Search by voice",
+  "speechSearchNotAvailable": "Voice search is not available on this device.",
+  "speechSearchError": "Voice search failed: {error}",
+  "@speechSearchError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "addCustomerTooltip": "Add customer",
+  "addCustomer": "Add customer",
+  "editCustomer": "Edit customer",
+  "customerNameLabel": "Name",
+  "customerPhoneLabel": "Phone number",
+  "phoneHintDigits": "10 digits",
+  "customerAddressLabel": "Address",
+  "deliveryShift": "Delivery shift",
+  "typeOfMilk": "Type of milk",
+  "save": "Save",
+  "validationNameRequired": "Please enter a name",
+  "validationPhoneEmpty": "Enter a 10-digit phone number",
+  "validationPhoneLength": "Phone must be exactly 10 digits",
+  "validationPhoneDigits": "Use numbers only (10 digits)",
+  "listEditCustomer": "Edit customer",
+  "listBill": "Bill",
+  "listDelete": "Delete",
+  "routeSuffix": "{shift} route",
+  "@routeSuffix": {
+    "placeholders": {
+      "shift": {}
+    }
+  },
+  "billTitle": "Bill · {name}",
+  "@billTitle": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "billPeriodExplanation": "Milk is counted from {start} to {end} (delivered days with quantity).",
+  "@billPeriodExplanation": {
+    "placeholders": {
+      "start": {},
+      "end": {}
+    }
+  },
+  "shareBillPdfTooltip": "Share bill as PDF",
+  "billByMonth": "By month",
+  "billDateRange": "Date range",
+  "period": "Period",
+  "month": "Month",
+  "billThrough": "Bill through",
+  "from": "From",
+  "to": "To",
+  "totals": "Totals",
+  "totalMilk": "Total milk",
+  "ratePerLitre": "Rate per litre",
+  "totalPayable": "Total payable",
+  "rateNegativeError": "Rate cannot be negative.",
+  "shareBillError": "Could not share bill: {error}",
+  "@shareBillError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "shareBillSubject": "Bill · {name}",
+  "@shareBillSubject": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "shareBillText": "Milk bill (PDF).",
+  "calendarNoRecordDay": "No record",
+  "calendarLitresSuffix": "{amount} litres",
+  "@calendarLitresSuffix": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "calendarDaySemantics": "Day {day}, {detail}. Tap for details.",
+  "@calendarDaySemantics": {
+    "placeholders": {
+      "day": {},
+      "detail": {}
+    }
+  },
+  "calendarNoDeliveryYet": "No delivery recorded for this day yet.",
+  "calendarMilkDelivered": "Milk delivered",
+  "calendarAbsentLong": "Not delivered — no milk was dropped this day.",
+  "calendarRecordOnToday": "Record or edit on Today",
+  "calendarOpensTodayHint": "Opens the Today tab with this date so you can change liters.",
+  "close": "Close",
+  "calendarPrevMonth": "Previous month",
+  "calendarNextMonth": "Next month",
+  "calendarLegend": "Legend",
+  "calendarLegendPresent": "Milk delivered",
+  "calendarLegendAbsent": "Not delivered",
+  "calendarFooterHint": "Tap any day to see milk amount or delivery status. From that screen you can open Today to edit.",
+  "monthSummaryTitle": "Month summary",
+  "dateRangeTotalsTitle": "Date range totals",
+  "monthSegment": "Month",
+  "dateRangeSegment": "Date range",
+  "noDataMonth": "No data for this month",
+  "noDataPeriod": "No data for this period",
+  "hintNoDataMonth": "Add customers and record daily deliveries to see totals here.",
+  "hintNoDataPeriod": "Try a different date range or record deliveries for these days.",
+  "customerNotFound": "Customer not found.",
+  "monthRowSubtitle": "Delivered: {present} days · Not delivered: {absent} days",
+  "@monthRowSubtitle": {
+    "placeholders": {
+      "present": {},
+      "absent": {}
+    }
+  },
+  "historyTitle": "History",
+  "historyNoDeliveries": "No deliveries recorded for this date.",
+  "profileTitle": "Profile",
+  "profileSectionPersonal": "Personal",
+  "profileSectionBusiness": "Business",
+  "profileSectionPayment": "Payment (bills)",
+  "profileSectionLanguage": "Language",
+  "profileOwnerName": "Your name",
+  "profileOwnerPhone": "Your phone",
+  "profileDairyName": "Dairy / business name",
+  "profileUpiId": "UPI ID",
+  "profileUpiHint": "e.g. name@paytm",
+  "profilePayeeName": "Payee name (for QR)",
+  "profilePayeeHint": "Your name or business",
+  "profileUpiHelp": "Shown on PDF bills. Leave UPI ID empty to hide payment block. You can use a custom QR image below.",
+  "profileChooseQr": "Choose UPI QR image",
+  "profileRemoveQr": "Remove QR image",
+  "profileSave": "Save",
+  "profileSaved": "Profile saved",
+  "profileSaveError": "Could not save: {error}",
+  "@profileSaveError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "languageSystem": "System default",
+  "languageEnglish": "English",
+  "languageHindi": "Hindi",
+  "pdfTitleDefault": "Bill",
+  "pdfTitleWithDairy": "{name} — Bill",
+  "@pdfTitleWithDairy": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "pdfGenerated": "Generated: {dateTime}",
+  "@pdfGenerated": {
+    "placeholders": {
+      "dateTime": {}
+    }
+  },
+  "pdfCustomer": "Customer",
+  "pdfPhonePrefix": "Phone: {phone}",
+  "@pdfPhonePrefix": {
+    "placeholders": {
+      "phone": {}
+    }
+  },
+  "pdfPeriod": "Period",
+  "pdfTotals": "Totals",
+  "pdfTotalMilk": "Total milk",
+  "pdfRatePerLitre": "Rate per litre",
+  "pdfTotalPayable": "Total payable",
+  "pdfAmountDue": "Amount due",
+  "pdfBalanceLineNeutral": "Opening balance: none",
+  "pdfBalanceLineCredit": "Opening balance (credit): Rs. {amount}",
+  "@pdfBalanceLineCredit": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "pdfBalanceLineDebt": "Opening balance (owed): Rs. {amount}",
+  "@pdfBalanceLineDebt": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "pdfMilkSubtotalAmount": "Milk subtotal: Rs. {amount}",
+  "@pdfMilkSubtotalAmount": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "pdfAmountDueAmount": "Amount due: Rs. {amount}",
+  "@pdfAmountDueAmount": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "pdfRecordedLine": "Recorded — Paid Rs. {paid}, closing balance Rs. {closing}",
+  "@pdfRecordedLine": {
+    "placeholders": {
+      "paid": {},
+      "closing": {}
+    }
+  },
+  "billOpeningBalance": "Opening balance",
+  "billOpeningCreditDetail": "Credit reduces this bill",
+  "billOpeningDebtDetail": "Debt increases this bill",
+  "billMilkSubtotal": "Milk subtotal",
+  "billAmountDue": "Amount due",
+  "billAmountPaid": "Amount paid",
+  "billRecordPayment": "Record payment",
+  "billUpdatePayment": "Update payment",
+  "billPeriodAlreadySettled": "Payment on file — change the amount below and tap Update if you need to correct it.",
+  "billSettlementSaved": "Payment recorded. Balance updated.",
+  "billSettlementUpdated": "Payment updated. Balance adjusted.",
+  "billSettlementDuplicate": "A payment for this period was already recorded.",
+  "billPaidInvalid": "Enter a valid amount paid",
+  "pdfDailyDetail": "Daily detail",
+  "pdfDateColumn": "Date",
+  "pdfLitersColumn": "Liters",
+  "pdfSummaryLine": "Summary: delivered {present} days, not delivered {absent}, no entry {noEntry}",
+  "@pdfSummaryLine": {
+    "placeholders": {
+      "present": {},
+      "absent": {},
+      "noEntry": {}
+    }
+  },
+  "pdfPayViaUpi": "Pay via UPI",
+  "pdfUpiIdLine": "UPI ID: {id}",
+  "@pdfUpiIdLine": {
+    "placeholders": {
+      "id": {}
+    }
+  },
+  "pdfScanQrHint": "Scan this QR with any UPI app (PhonePe, Google Pay, Paytm, etc.) to pay.",
+  "pdfDayAbsent": "Not delivered",
+  "pdfDayNoEntry": "No entry",
+  "loginTitle": "Sign in",
+  "loginSubtitle": "Sign in with Google or your email to sync data across devices.",
+  "signInWithGoogle": "Continue with Google",
+  "authEmailHint": "Email",
+  "authPasswordHint": "Password (min. 6 characters)",
+  "authSignInWithEmail": "Sign in with email",
+  "authCreateAccount": "Create account",
+  "authHaveAccount": "Already have an account? Sign in",
+  "authNeedAccount": "Need an account? Register",
+  "signOut": "Sign out",
+  "authCancelled": "Sign-in was cancelled.",
+  "authNetworkError": "No internet connection. Check your network and try again.",
+  "authSignInFailed": "Sign-in failed: {message}",
+  "@authSignInFailed": {
+    "placeholders": {
+      "message": {}
+    }
+  },
+  "authSignOutFailed": "Could not sign out: {message}",
+  "@authSignOutFailed": {
+    "placeholders": {
+      "message": {}
+    }
+  },
+  "voiceAssistantTitle": "Voice assistant",
+  "voiceAssistantHint": "Tap the mic and speak in Hindi, e.g. \"Ramesh ko subah 2 litre doodh diya\"",
+  "voiceAssistantProcessing": "AI is processing…",
+  "voiceAssistantListening": "Listening…",
+  "voiceAssistantSuccess": "Done",
+  "voiceAssistantError": "Error",
+  "voiceAssistantConfirmation": "Confirmation",
+  "voiceAssistantPickCustomer": "Please choose a customer",
+  "voiceAssistantTryAgain": "Try again",
+  "voiceAssistantOpen": "Voice assistant"
+}

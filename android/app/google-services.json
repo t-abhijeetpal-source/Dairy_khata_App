@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "848541733329",
+    "project_id": "dairy-entry-app",
+    "storage_bucket": "dairy-entry-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:848541733329:android:d8ab23b127ba71b4e450f0",
+        "android_client_info": {
+          "package_name": "com.dairyapp.dairy_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "848541733329-r4sq4uhh8143q3f2grlsaupjm7ubegtu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2Rt9vgmr2-Nt71OhRMLuWwf9wbss6t-8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "848541733329-r4sq4uhh8143q3f2grlsaupjm7ubegtu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

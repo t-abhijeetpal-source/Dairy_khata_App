@@ -1,0 +1,407 @@
+{
+  "@@locale": "hi",
+  "appTitle": "डेयरी ऐप",
+  "splashTapToContinue": "जारी रखने के लिए कहीं भी टैप करें",
+  "splashTagline": "ताज़ा दूध, रोज़ाना हिसाब आसान।",
+  "navToday": "आज",
+  "navCustomers": "ग्राहक",
+  "navMonth": "महीना",
+  "navHistory": "इतिहास",
+  "navProfile": "प्रोफ़ाइल",
+  "homeTitle": "दैनिक दूध एंट्री",
+  "moreOptionsTooltip": "और विकल्प",
+  "themeSystem": "थीम: सिस्टम",
+  "themeLight": "थीम: हल्का",
+  "themeDark": "थीम: गहरा",
+  "openProfile": "प्रोफ़ाइल खोलें",
+  "copyPreviousDay": "पिछले दिन से कॉपी करें",
+  "markAllPresent": "सभी को वितरित चिह्नित करें",
+  "dialogCopyPreviousTitle": "पिछले दिन से कॉपी करें?",
+  "dialogCopyPreviousBody": "{shift} मार्ग की एंट्री {fromDate} से {toDate} तक कॉपी करें।",
+  "@dialogCopyPreviousBody": {
+    "placeholders": {
+      "shift": {},
+      "fromDate": {},
+      "toDate": {}
+    }
+  },
+  "overwriteExistingTitle": "मौजूदा एंट्री अधिलेखित करें",
+  "overwriteExistingSubtitle": "बंद होने पर, जिन ग्राहकों की उस दिन पहले से पंक्ति है, वे छोड़ दिए जाएंगे।",
+  "cancel": "रद्द करें",
+  "copy": "कॉपी करें",
+  "overwriteRowsTitle": "मौजूदा पंक्तियाँ अधिलेखित करें?",
+  "overwriteRowsBody": "इस तारीख की मौजूदा दूध एंट्री पिछले दिन के मानों से बदल दी जाएँगी। यह स्वतः पूर्ववत नहीं हो सकता।",
+  "overwrite": "अधिलेखित करें",
+  "snackCopyResult": "कॉपी: {applied} अपडेट, {skipped} छोड़े गए।",
+  "@snackCopyResult": {
+    "placeholders": {
+      "applied": {},
+      "skipped": {}
+    }
+  },
+  "snackCopyFailed": "कॉपी विफल: {error}",
+  "@snackCopyFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "dialogMarkEveryoneTitle": "सभी को वितरित चिह्नित करें?",
+  "dialogMarkEveryoneBody": "{date} को {shift} के लिए: जहाँ रिकॉर्ड नहीं वहाँ वितरित (0 L) पंक्ति जोड़ता है, और वितरित नहीं को 0 L के साथ वितरित करता है। मौजूदा वितरित पंक्तियाँ वैसी ही रहती हैं।",
+  "@dialogMarkEveryoneBody": {
+    "placeholders": {
+      "shift": {},
+      "date": {}
+    }
+  },
+  "markAllPresentButton": "सभी वितरित",
+  "snackMarkUpdated": "{count} ग्राहक अपडेट किए गए।",
+  "@snackMarkUpdated": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "snackMarkFailed": "अपडेट नहीं हो सका: {error}",
+  "@snackMarkFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "homeErrorLoad": "आज की सूची लोड नहीं हो सकी। इंटरनेट जाँचें और थोड़ी देर बाद दोबारा प्रयास करें।",
+  "retry": "पुनः प्रयास",
+  "shiftMorning": "सुबह",
+  "shiftEvening": "शाम",
+  "searchCustomerHint": "नाम से ग्राहक खोजें",
+  "clearSearchTooltip": "खोज साफ़ करें",
+  "noShiftCustomers": "कोई {shift} ग्राहक नहीं",
+  "@noShiftCustomers": {
+    "placeholders": {
+      "shift": {}
+    }
+  },
+  "noCustomersYet": "अभी कोई ग्राहक नहीं",
+  "hintAddCustomersShift": "ऊपर शिफ्ट बदलें या ग्राहक टैब में इस मार्ग के ग्राहक जोड़ें।",
+  "hintAddCustomersEmpty": "दूध डिलीवरी दर्ज करने के लिए ग्राहक टैब से ग्राहक जोड़ें।",
+  "addCustomers": "ग्राहक जोड़ें",
+  "noNameMatches": "नाम से कोई मेल नहीं",
+  "customerSave": "सेव करें",
+  "customerPresent": "वितरित",
+  "customerAbsent": "वितरित नहीं",
+  "milkAmount": "दूध की मात्रा",
+  "otherAmount": "अन्य",
+  "typeAmount": "मात्रा टाइप करें",
+  "amountHint": "उदा. 1.75",
+  "customerRowHintPresent": "सूची से या अन्य चुनें, फिर सेव टैप करें।",
+  "customerRowHintAbsent": "ऊपर बदलने पर वितरित नहीं सेव हो जाता है।",
+  "couldNotSave": "सेव नहीं हो सका: {error}",
+  "@couldNotSave": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "milkCow": "गाय",
+  "milkBuffalo": "भैंस",
+  "customersTitle": "ग्राहक",
+  "menuExportTooltip": "निर्यात, बैकअप, प्रोफ़ाइल",
+  "exportCsv": "CSV निर्यात (शेयर)",
+  "shareDatabase": "डेटाबेस फ़ाइल शेयर करें",
+  "openBusinessProfile": "व्यवसाय प्रोफ़ाइल (UPI)",
+  "deleteCustomerTitle": "ग्राहक हटाएँ?",
+  "deleteCustomerBodyHistory": "{name} के {count} डिलीवरी रिकॉर्ड हैं। हटाने पर ग्राहक और पूरा इतिहास मिट जाएगा।",
+  "@deleteCustomerBodyHistory": {
+    "placeholders": {
+      "name": {},
+      "count": {}
+    }
+  },
+  "deleteCustomerBodySimple": "{name} हटाएँ?",
+  "@deleteCustomerBodySimple": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "delete": "हटाएँ",
+  "exportCsvError": "CSV निर्यात नहीं हो सका: {error}",
+  "@exportCsvError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "shareDbError": "डेटाबेस शेयर नहीं हो सका: {error}",
+  "@shareDbError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "noCustomers": "कोई ग्राहक नहीं",
+  "tapToAddCustomer": "पहला ग्राहक जोड़ने के लिए + टैप करें।",
+  "searchCustomersHint": "नाम, फ़ोन, पता खोजें…",
+  "clear": "साफ़ करें",
+  "noSearchResults": "आपकी खोज से कोई मेल नहीं।",
+  "tryDifferentSearch": "दूसरा कीवर्ड आज़माएँ।",
+  "searchByVoiceTooltip": "आवाज़ से खोजें",
+  "speechSearchNotAvailable": "इस डिवाइस पर आवाज़ से खोज उपलब्ध नहीं है।",
+  "speechSearchError": "आवाज़ खोज विफल: {error}",
+  "@speechSearchError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "addCustomerTooltip": "ग्राहक जोड़ें",
+  "addCustomer": "ग्राहक जोड़ें",
+  "editCustomer": "ग्राहक संपादित करें",
+  "customerNameLabel": "नाम",
+  "customerPhoneLabel": "फ़ोन नंबर",
+  "phoneHintDigits": "10 अंक",
+  "customerAddressLabel": "पता",
+  "deliveryShift": "डिलीवरी शिफ्ट",
+  "typeOfMilk": "दूध का प्रकार",
+  "save": "सेव करें",
+  "validationNameRequired": "कृपया नाम दर्ज करें",
+  "validationPhoneEmpty": "10 अंकों का फ़ोन दर्ज करें",
+  "validationPhoneLength": "फ़ोन ठीक 10 अंक होना चाहिए",
+  "validationPhoneDigits": "केवल अंक (10 अंक)",
+  "listEditCustomer": "ग्राहक संपादित करें",
+  "listBill": "बिल",
+  "listDelete": "हटाएँ",
+  "routeSuffix": "{shift} मार्ग",
+  "@routeSuffix": {
+    "placeholders": {
+      "shift": {}
+    }
+  },
+  "billTitle": "बिल · {name}",
+  "@billTitle": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "billPeriodExplanation": "दूध की गिनती {start} से {end} तक (मात्रा वाले वितरित दिन)।",
+  "@billPeriodExplanation": {
+    "placeholders": {
+      "start": {},
+      "end": {}
+    }
+  },
+  "shareBillPdfTooltip": "बिल PDF के रूप में शेयर करें",
+  "billByMonth": "महीने से",
+  "billDateRange": "तारीख सीमा",
+  "period": "अवधि",
+  "month": "महीना",
+  "billThrough": "बिल कहाँ तक",
+  "from": "से",
+  "to": "तक",
+  "totals": "कुल",
+  "totalMilk": "कुल दूध",
+  "ratePerLitre": "प्रति लीटर दर",
+  "totalPayable": "कुल देय",
+  "rateNegativeError": "दर ऋणात्मक नहीं हो सकती।",
+  "shareBillError": "बिल शेयर नहीं हो सका: {error}",
+  "@shareBillError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "shareBillSubject": "बिल · {name}",
+  "@shareBillSubject": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "shareBillText": "दूध बिल (PDF)।",
+  "calendarNoRecordDay": "कोई रिकॉर्ड नहीं",
+  "calendarLitresSuffix": "{amount} लीटर",
+  "@calendarLitresSuffix": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "calendarDaySemantics": "दिन {day}, {detail}। विवरण के लिए टैप करें।",
+  "@calendarDaySemantics": {
+    "placeholders": {
+      "day": {},
+      "detail": {}
+    }
+  },
+  "calendarNoDeliveryYet": "इस दिन अभी कोई डिलीवरी दर्ज नहीं।",
+  "calendarMilkDelivered": "दूध वितरित",
+  "calendarAbsentLong": "वितरित नहीं — इस दिन दूध नहीं पहुँचा।",
+  "calendarRecordOnToday": "आज पर दर्ज या संपादित करें",
+  "calendarOpensTodayHint": "इस तारीख के साथ आज टैब खोलता है ताकि आप लीटर बदल सकें।",
+  "close": "बंद करें",
+  "calendarPrevMonth": "पिछला महीना",
+  "calendarNextMonth": "अगला महीना",
+  "calendarLegend": "कुंजी",
+  "calendarLegendPresent": "दूध वितरित",
+  "calendarLegendAbsent": "वितरित नहीं",
+  "calendarFooterHint": "किसी भी दिन टैप करें — दूध की मात्रा या डिलीवरी स्थिति देखें। वहाँ से आज खोलकर संपादित करें।",
+  "monthSummaryTitle": "महीना सारांश",
+  "dateRangeTotalsTitle": "तारीख सीमा कुल",
+  "monthSegment": "महीना",
+  "dateRangeSegment": "तारीख सीमा",
+  "noDataMonth": "इस महीने कोई डेटा नहीं",
+  "noDataPeriod": "इस अवधि में कोई डेटा नहीं",
+  "hintNoDataMonth": "कुल देखने के लिए ग्राहक जोड़ें और दैनिक डिलीवरी दर्ज करें।",
+  "hintNoDataPeriod": "दूसरी तारीख सीमा आज़माएँ या इन दिनों की डिलीवरी दर्ज करें।",
+  "customerNotFound": "ग्राहक नहीं मिला।",
+  "monthRowSubtitle": "वितरित: {present} दिन · वितरित नहीं: {absent} दिन",
+  "@monthRowSubtitle": {
+    "placeholders": {
+      "present": {},
+      "absent": {}
+    }
+  },
+  "historyTitle": "इतिहास",
+  "historyNoDeliveries": "इस तारीख के लिए कोई डिलीवरी दर्ज नहीं।",
+  "profileTitle": "प्रोफ़ाइल",
+  "profileSectionPersonal": "व्यक्तिगत",
+  "profileSectionBusiness": "व्यवसाय",
+  "profileSectionPayment": "भुगतान (बिल)",
+  "profileSectionLanguage": "भाषा",
+  "profileOwnerName": "आपका नाम",
+  "profileOwnerPhone": "आपका फ़ोन",
+  "profileDairyName": "डेयरी / व्यवसाय का नाम",
+  "profileUpiId": "UPI ID",
+  "profileUpiHint": "उदा. naam@paytm",
+  "profilePayeeName": "प्राप्तकर्ता नाम (QR के लिए)",
+  "profilePayeeHint": "आपका नाम या व्यवसाय",
+  "profileUpiHelp": "PDF बिल पर दिखता है। UPI खाली छोड़ने पर भुगतान ब्लॉक छिपेगा। नीचे कस्टम QR चित्र चुन सकते हैं।",
+  "profileChooseQr": "UPI QR चित्र चुनें",
+  "profileRemoveQr": "QR चित्र हटाएँ",
+  "profileSave": "सेव करें",
+  "profileSaved": "प्रोफ़ाइल सेव हो गई",
+  "profileSaveError": "सेव नहीं हो सका: {error}",
+  "@profileSaveError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "languageSystem": "सिस्टम डिफ़ॉल्ट",
+  "languageEnglish": "अंग्रेज़ी",
+  "languageHindi": "हिंदी",
+  "pdfTitleDefault": "बिल",
+  "pdfTitleWithDairy": "{name} — बिल",
+  "@pdfTitleWithDairy": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "pdfGenerated": "बनाया गया: {dateTime}",
+  "@pdfGenerated": {
+    "placeholders": {
+      "dateTime": {}
+    }
+  },
+  "pdfCustomer": "ग्राहक",
+  "pdfPhonePrefix": "फ़ोन: {phone}",
+  "@pdfPhonePrefix": {
+    "placeholders": {
+      "phone": {}
+    }
+  },
+  "pdfPeriod": "अवधि",
+  "pdfTotals": "कुल",
+  "pdfTotalMilk": "कुल दूध",
+  "pdfRatePerLitre": "प्रति लीटर दर",
+  "pdfTotalPayable": "कुल देय",
+  "pdfAmountDue": "देय राशि",
+  "pdfBalanceLineNeutral": "प्रारंभिक शेष: कोई नहीं",
+  "pdfBalanceLineCredit": "प्रारंभिक शेष (जमा): ₹ {amount}",
+  "@pdfBalanceLineCredit": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "pdfBalanceLineDebt": "प्रारंभिक शेष (बाकी): ₹ {amount}",
+  "@pdfBalanceLineDebt": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "pdfMilkSubtotalAmount": "दूध उप-योग: ₹ {amount}",
+  "@pdfMilkSubtotalAmount": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "pdfAmountDueAmount": "देय राशि: ₹ {amount}",
+  "@pdfAmountDueAmount": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "pdfRecordedLine": "दर्ज — भुगतान ₹ {paid}, अंतिम शेष ₹ {closing}",
+  "@pdfRecordedLine": {
+    "placeholders": {
+      "paid": {},
+      "closing": {}
+    }
+  },
+  "billOpeningBalance": "प्रारंभिक शेष",
+  "billOpeningCreditDetail": "जमा इस बिल में कटौती करती है",
+  "billOpeningDebtDetail": "बकाया इस बिल में जुड़ता है",
+  "billMilkSubtotal": "दूध उप-योग",
+  "billAmountDue": "देय राशि",
+  "billAmountPaid": "भुगतान राशि",
+  "billRecordPayment": "भुगतान दर्ज करें",
+  "billUpdatePayment": "भुगतान अपडेट करें",
+  "billPeriodAlreadySettled": "भुगतान दर्ज है — सुधार के लिए नीचे राशि बदलकर अपडेट दबाएँ।",
+  "billSettlementSaved": "भुगतान दर्ज। शेष अपडेट।",
+  "billSettlementUpdated": "भुगतान अपडेट। शेष समायोजित।",
+  "billSettlementDuplicate": "इस अवधि का भुगतान पहले दर्ज है।",
+  "billPaidInvalid": "वैध भुगतान राशि दर्ज करें",
+  "pdfDailyDetail": "दैनिक विवरण",
+  "pdfDateColumn": "तारीख",
+  "pdfLitersColumn": "लीटर",
+  "pdfSummaryLine": "सारांश: वितरित {present} दिन, वितरित नहीं {absent}, कोई एंट्री नहीं {noEntry}",
+  "@pdfSummaryLine": {
+    "placeholders": {
+      "present": {},
+      "absent": {},
+      "noEntry": {}
+    }
+  },
+  "pdfPayViaUpi": "UPI से भुगतान",
+  "pdfUpiIdLine": "UPI ID: {id}",
+  "@pdfUpiIdLine": {
+    "placeholders": {
+      "id": {}
+    }
+  },
+  "pdfScanQrHint": "भुगतान के लिए किसी भी UPI ऐप (PhonePe, Google Pay, Paytm आदि) से इस QR को स्कैन करें।",
+  "pdfDayAbsent": "वितरित नहीं",
+  "pdfDayNoEntry": "कोई एंट्री नहीं",
+  "loginTitle": "साइन इन",
+  "loginSubtitle": "Google या ईमेल से साइन इन करके अपना डेटा सभी डिवाइस पर सिंक करें।",
+  "signInWithGoogle": "Google के साथ जारी रखें",
+  "authEmailHint": "ईमेल",
+  "authPasswordHint": "पासवर्ड (कम से कम 6 अक्षर)",
+  "authSignInWithEmail": "ईमेल से साइन इन",
+  "authCreateAccount": "खाता बनाएँ",
+  "authHaveAccount": "पहले से खाता है? साइन इन",
+  "authNeedAccount": "खाता नहीं है? रजिस्टर",
+  "signOut": "साइन आउट",
+  "authCancelled": "साइन इन रद्द किया गया।",
+  "authNetworkError": "इंटरनेट कनेक्शन नहीं। नेटवर्क जाँचें और दोबारा प्रयास करें।",
+  "authSignInFailed": "साइन इन विफल: {message}",
+  "@authSignInFailed": {
+    "placeholders": {
+      "message": {}
+    }
+  },
+  "authSignOutFailed": "साइन आउट नहीं हो सका: {message}",
+  "@authSignOutFailed": {
+    "placeholders": {
+      "message": {}
+    }
+  },
+  "voiceAssistantTitle": "आवाज़ सहायक",
+  "voiceAssistantHint": "माइक दबाएँ और हिंदी में बोलें, जैसे \"रमेश को सुबह 2 लीटर दूध दिया\"",
+  "voiceAssistantProcessing": "AI समझ रहा है…",
+  "voiceAssistantListening": "सुन रहा हूँ…",
+  "voiceAssistantSuccess": "सफल",
+  "voiceAssistantError": "त्रुटि",
+  "voiceAssistantConfirmation": "पुष्टि",
+  "voiceAssistantPickCustomer": "कृपया ग्राहक चुनें",
+  "voiceAssistantTryAgain": "फिर से प्रयास करें",
+  "voiceAssistantOpen": "आवाज़ सहायक"
+}
